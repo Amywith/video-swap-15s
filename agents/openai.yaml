@@ -1,0 +1,4 @@
+interface:
+  display_name: "复刻视频提示词"
+  short_description: "将参考视频控制在15秒内，高频抽帧并生成去品牌的换人提示词"
+  default_prompt: "用 $video-swap-15s 处理参考视频并生成去品牌换人提示词。"
